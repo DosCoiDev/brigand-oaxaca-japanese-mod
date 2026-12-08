@@ -1,0 +1,14 @@
+# This repository intentionally contains public documentation only.
+# Translation payloads are attached to Releases, not mixed with private work.
+*.zip
+*.7z
+*.exe
+*.dll
+*.ini
+*.log
+.env*
+work/
+private*/
+backup*/
+Saves/
+Settings.ini
