@@ -1,6 +1,22 @@
-# Brigand: Oaxaca 日本語化MOD
+# Brigand: Oaxaca — Japanese Translation Mod / 日本語化MOD
 
 [English](README.en.md) · [ダウンロード / Releases](https://github.com/DosCoiDev/brigand-oaxaca-japanese-mod/releases) · [詳細な導入・撤去手順](INSTALL.md) · [既知の制約](KNOWN_ISSUES.md)
+
+## English overview
+
+An unofficial Japanese localization mod for **Brigand: Oaxaca**, covering the base game, all story DLCs and included stories (eight sections in total). The project contains **34,076 translation units**, produced primarily with a local AI translation pipeline using PLaMo 3 Translate, terminology dictionaries, automated validation and limited Codex repairs.
+
+- **v0.1.0-beta**, built against Windows / Steam 18.9B (Build 27019873).
+- All eight sections have undergone static verification. Japanese startup and gameplay have been confirmed; full-game and all-section runtime testing is not complete.
+- No executable modifications or additional DLLs are required.
+- Choose either the base-only or all-eight-sections ZIP from Releases. The latter already includes the base game; install only the sections you own and have installed.
+- Installation requires local asset copying and editing three existing entries in `Settings.ini` (language and fonts).
+
+**[Download the mod](https://github.com/DosCoiDev/brigand-oaxaca-japanese-mod/releases/tag/v0.1.0-beta)** · **[English README](README.en.md)** · **[English installation guide](INSTALL.en.md)** · [Known limitations and safety notes](KNOWN_ISSUES.md)
+
+If you also use the [Two-Hole Balaclava Mods](https://github.com/DosCoiDev/brigand-balaclava-mods), install them before the Japanese translation mod.
+
+---
 
 **非公式の日本語化MOD、v0.1.0-betaです。** 本編・全DLC・付属ストーリーを含む合計8区分に対応します。正規ゲームと、利用する区分に必要なDLCを別途所有・インストールしてください。
 
